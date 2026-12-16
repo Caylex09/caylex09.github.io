@@ -6,7 +6,7 @@
   <link href="https://blog.cyx2009.top/atom.xml" rel="self"/>
   
   <link href="https://blog.cyx2009.top/"/>
-  <updated>2026-11-25T03:11:47.907Z</updated>
+  <updated>2026-12-16T02:58:46.347Z</updated>
   <id>https://blog.cyx2009.top/</id>
   
   <author>
@@ -15,6 +15,40 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>[&#x9898;&#x89e3;] &#x6742;&#x9898;&#x9009;&#x8bb2; 20</title>
+    <link href="https://blog.cyx2009.top/archives/potpourri_20/"/>
+    <id>https://blog.cyx2009.top/archives/potpourri_20/</id>
+    <published>2026-12-16T02:49:00.000Z</published>
+    <updated>2026-12-16T02:58:46.347Z</updated>
+    
+    
+    <summary type="html">CF2297F Left Right, Right Left... &#x523b;&#x753b;&#x4e00;&#x4e0b;&#x8fd9;&#x4e2a;&#x64cd;&#x4f5c;&#x7ed3;&#x679c;&#x7684;&#x7b49;&#x4ef7;&#x5224;&#x636e;&#x5f62;&#x5f0f;&#xff0c;&#x56e0;&#x4e3a;&#x653e;&#x5230;&#x540e;&#x9762;&#x548c;&#x653e;&#x5230;&#x524d;&#x9762;&#x7684;&#x65f6;&#x5019;&#x987a;&#x5e8f;&#x662f;&#x53ef;&#x4ee5;&#x81ea;&#x5df1;&#x8c03;&#x6574;&#x7684;&#xff0c;&#x6240;&#x4ee5;&#x76f8;&#x5f53;&#x4e8e;&#x662f;&#x95ee;&#x80fd;&#x4e0d;&#x80fd;&#x9009;&#x4e00;&#x4e2a;&#x9012;&#x589e;&#x7684;&#x5b50;&#x5e8f;&#x5217;&#x51fa;&#x6765;&#xff0c;&#x7136;&#x540e;&#x503c;&#x57df;&#x66f4;&#x5c0f;&#x7684;&#x53ea;&#x6709;&#x5947;&#x6570;&#xff0c;&#x503c;&#x57df;&#x66f4;&#x5927;&#x7684;&#x53ea;&#x6709;&#x5076;&#x6570;&#x3002; &#x8fd9;&#x4e2a;&#x8fd8;&#x662f;&#x6709;&#x70b9;&#x96be;&#x53d7;&#xff0c;&#x518d;&#x53d8;&#x4e00;&#x4e0b;&#x8f6c;&#x5316;&#xff0c;&#x53d8;&#x6210;&#x80fd;&#x4e0d;&#x80fd;&#x9009;&#x4e00;&#x6bb5;&#x5947;&#x6570;&#x503c;&#x57df;&#x4e0a;&#x7684;&#x524d;&#x7f00;&#x548c;&#x4e00;&#x6bb5;&#x5076;&#x6570;&#x503c;&#x2026;</summary>
+    
+    
+    
+    <category term="Solution" scheme="https://blog.cyx2009.top/categories/Solution/"/>
+    
+    
+  </entry>
+  
+  <entry>
+    <title>[&#x6e38;&#x8bb0;] NOIP 2026 &#x6e38;&#x8bb0; | &#x4f60;&#x770b;&#x90a3;&#x51e4;&#x7fe5;&#x9f99;&#x9aa7;&#x51cc;&#x70df;&#x9601;&#x4e0a;&#x5b9d;&#x5251;&#x950b;&#xff0c;&#x5982;&#x6b64;&#x58ee;&#x9614;&#x65f6;&#x4ee3;&#x600e;&#x7518;&#x5fc3;&#x5e73;&#x5eb8;</title>
+    <link href="https://blog.cyx2009.top/archives/NOIP2026/"/>
+    <id>https://blog.cyx2009.top/archives/NOIP2026/</id>
+    <published>2026-11-26T13:09:00.000Z</published>
+    <updated>2026-12-04T03:38:31.539Z</updated>
+    
+    
+    <summary type="html">&#x731c;&#x4e0d;&#x5230;&#x4eca;&#x751f;&#x522b;&#x540e;&#x8fd8;&#x4f1a;&#x5728;&#x54ea;&#x4e16;&#x91cd;&#x9022;&#xff0c; &#x5feb;&#x5524;&#x51fa;&#x5343;&#x91d1;&#x7f8e;&#x9152;&#x5bf9;&#x996e;&#x4ece;&#x5bb9;&#x3002; &#x4f60;&#x770b;&#x90a3;&#x51e4;&#x7fe5;&#x9f99;&#x9aa7;&#x51cc;&#x70df;&#x9601;&#x4e0a;&#x5b9d;&#x5251;&#x950b;&#xff0c; &#x5982;&#x6b64;&#x58ee;&#x9614;&#x65f6;&#x4ee3;&#x600e;&#x7518;&#x5fc3;&#x5e73;&#x5eb8;&#x3002; &#x8bf7;&#x5927;&#x5bb6;&#x5b66;&#x4e60;&#xff1a; &#x3010;&#x6d77;&#x4f0a;/&#x8bd7;&#x5cb8;&#x539f;&#x521b;&#x3011;&#x9752;&#x9e1f;&#x8854;&#x98ce;&#x3010;&#x5fd8;&#x5ddd;&#x98ce;&#x534e;&#x5f55;&#x3011;_&#x54d4;&#x54e9;&#x54d4;&#x54e9;_bilibili &#x30d6;&#x30eb;&#x30fc;&#x30d0;&#x30fc;&#x30c9;&#xff08;&#x9752;&#x9e1f;&#xff09; - &#x3044;&#x304d;&#x3082;&#x306e;&#x304c;&#x304b;&#x308a; - &#x5355;&#x66f2; - &#x7f51;&#x6613;&#x4e91;&#x97f3;&#x4e50; Day -2 CSP &#x7206;&#x70b8;&#x540e;&#x53bb;&#x4e86;&#x6838;&#x6843;&#x7ebf;&#x4e0b;&#x8bad;&#x7ec3;&#xff0c;&#x4eca;&#x5929; &#x2026;</summary>
+    
+    
+    
+    <category term="TravelNote" scheme="https://blog.cyx2009.top/categories/TravelNote/"/>
+    
+    
+  </entry>
   
   <entry>
     <title>[&#x95f2;&#x8bdd;] 2026-11-25 &#x9c9c;&#x82b1; | &#x3c9; = 2.25</title>
@@ -38,7 +72,7 @@
     <link href="https://blog.cyx2009.top/archives/potpourri_19/"/>
     <id>https://blog.cyx2009.top/archives/potpourri_19/</id>
     <published>2026-11-20T12:48:00.000Z</published>
-    <updated>2026-11-25T03:16:06.480Z</updated>
+    <updated>2026-12-15T12:15:34.147Z</updated>
     
     
     <summary type="html">HTOJ GP30352 &#x4fee;&#x8def; (street) https://htoj.com.cn/cpp/oj/problem/detail?pid=22977274684288&amp;cid=22977276163840&amp;gid=22935790336000&amp;tab=1 &#x628a;&#x64cd;&#x4f5c;&#x5199;&#x6210; (a,b&#x2212;a) &#x524d;&#x8005;&#x662f;&#x9700;&#x6c42;&#x540e;&#x8005;&#x662f;&#x589e;&#x91cf;&#x3002;&#x90a3;&#x4e48; (N&#x2026;</summary>
@@ -319,46 +353,6 @@
     
     <category term="Solution" scheme="https://blog.cyx2009.top/categories/Solution/"/>
     
-    
-  </entry>
-  
-  <entry>
-    <title>[&#x9898;&#x89e3;] &#x6742;&#x9898;&#x9009;&#x8bb2; 13</title>
-    <link href="https://blog.cyx2009.top/archives/potpourri_13/"/>
-    <id>https://blog.cyx2009.top/archives/potpourri_13/</id>
-    <published>2026-05-09T12:18:00.000Z</published>
-    <updated>2026-09-21T04:01:46.883Z</updated>
-    
-    
-    <summary type="html">P4747 [CERC2017] Intrinsic Interval &#x61d2;&#x5f97;&#x5199;&#x4e86;&#x3002;&#x6ce8;&#x610f;&#x5230;&#x4ee5;&#x4e0b;&#x6027;&#x8d28;&#xff1a; &#x597d;&#x533a;&#x95f4;&#x53ea;&#x8981;&#x6ee1;&#x8db3; max&#x2061;&#x2212;min&#x2061;=r&#x2212;l&#x3002; &#x597d;&#x533a;&#x95f4;&#x7684;&#x4ea4;&#x4e5f;&#x662f;&#x597d;&#x533a;&#x95f4;&#xff0c;&#x597d;&#x533a;&#x95f4;&#x7684;&#x5e76;&#x4e5f;&#x662f;&#x597d;&#x533a;&#x95f4;&#x3002; &#x4e00;&#x4e2a;&#x533a;&#x95f4;&#x7684;&#x5bf9;&#x5e94;&#x6781;&#x5c0f;&#x5408;&#x6cd5;&#x597d;&#x533a;&#x95f4;&#xff0c;&#x4e00;&#x5b9a;&#x552f;&#x4e00;&#xff0c;&#x5e76;&#x4e14;&#x5176;&#x4ed6;&#x6240;&#x6709;&#x5408;&#x6cd5;&#x597d;&#x533a;&#x95f4;&#x90fd;&#x5305;&#x542b;&#x4ed6;&#x3002;&#x5426;&#x5219;&#x968f;&#x4fbf;&#x62ff;&#x4e24;&#x4e2a;&#x53d6;&#x4ea4;&#x80af;&#x5b9a;&#x66f4;&#x4f18;&#x3002; &#x4e8e;&#x662f;&#x6211;&#x4eec;&#x53ea;&#x60f3;&#x77e5;&#x9053;&#xff0c;&#x6bcf;&#x4e2a;&#x5de6;&#x7aef;&#x2026;</summary>
-    
-    
-    
-    <category term="Solution" scheme="https://blog.cyx2009.top/categories/Solution/"/>
-    
-    
-  </entry>
-  
-  <entry>
-    <title>[&#x9898;&#x89e3;] 2026 ICPC &#x897f;&#x5b89; &#x9080;&#x8bf7;&#x8d5b; &#x9898;&#x89e3;</title>
-    <link href="https://blog.cyx2009.top/archives/ICPC_2026_Xian_I/"/>
-    <id>https://blog.cyx2009.top/archives/ICPC_2026_Xian_I/</id>
-    <published>2026-04-20T06:54:00.000Z</published>
-    <updated>2026-08-28T00:12:29.431Z</updated>
-    
-    
-    <summary type="html">&#x6ca1;&#x53bb;&#xff0c;&#x4f46;&#x662f; tester&#x3002; vp &#x7684;&#x65f6;&#x5019;&#x6ca1;&#x961f;&#x53cb;&#x4e5f;&#x6ca1;&#x699c;&#xff0c;&#x5355;&#x6311; 8 &#x4e2a;&#x9898;&#xff0c;&#x8fc7;&#x9898;&#x987a;&#x5e8f;&#x4e5f;&#x662f;&#x7eaf;&#x968f;&#x673a;&#x3002;&#x4f53;&#x611f;&#x662f; E&lt;A=J&lt;B=D=I&lt;C&lt;K&#x3002;&#x5f53;&#x7136;&#x8fd9;&#x4e0d;&#x662f;&#x8fc7;&#x9898;&#x987a;&#x5e8f;&#x3002;&#x540e;&#x9762;&#x4e5f;&#x8fd8;&#x52a0;&#x4e86;&#x4e2a;&#x9898;&#x3002; A. North and South North and South - Problem - QOJ.ac &#x8bbe; s=&#x2211;ain&#xff0c;&#x82e5; s &#x4e0d;&#x662f;&#x6574;&#x6570;&#x76f4;&#x63a5;&#x65e0;&#x89e3;&#x2026;</summary>
-    
-    
-    
-    <category term="Solution" scheme="https://blog.cyx2009.top/categories/Solution/"/>
-    
-    
-    <category term="ICPC" scheme="https://blog.cyx2009.top/tags/ICPC/"/>
-    
-    <category term="Invitation" scheme="https://blog.cyx2009.top/tags/Invitation/"/>
-    
-    <category term="&#x897f;&#x5b89;" scheme="https://blog.cyx2009.top/tags/%E8%A5%BF%E5%AE%89/"/>
     
   </entry>
   

@@ -2,8 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
+    <loc>https://blog.cyx2009.top/archives/potpourri_20/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
     <loc>https://blog.cyx2009.top/archives/potpourri_19/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+
+  <url>
+    <loc>https://blog.cyx2009.top/archives/NOIP2026/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://blog.cyx2009.top/archives/NOIP2025/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 
   <url>
@@ -1119,11 +1134,6 @@
   <url>
     <loc>https://blog.cyx2009.top/archives/something_to_say/</loc>
     <lastmod>2025-12-19</lastmod>
-  </url>
-
-  <url>
-    <loc>https://blog.cyx2009.top/archives/NOIP2025/</loc>
-    <lastmod>2025-12-03</lastmod>
   </url>
 
   <url>
