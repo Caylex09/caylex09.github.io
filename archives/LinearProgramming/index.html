@@ -18,7 +18,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://testingcf.jsdelivr.net/gh/Caylex09/img@main/images/20260116/4858721a498ec6831cc2a51044abdf1b.png">
 <meta property="article:published_time" content="2026-01-13T02:59:00.000Z">
-<meta property="article:modified_time" content="2026-09-22T23:12:21.282Z">
+<meta property="article:modified_time" content="2026-12-19T09:32:29.199Z">
 <meta property="article:author" content="沉石鱼惊旋">
 <meta property="article:tag" content="网络流">
 <meta property="article:tag" content="线性规划">
@@ -296,7 +296,7 @@
 		<div class="input-group-prepend">
 			<span class="input-group-text"><i class="fa fa-search" aria-hidden="true"></i></span>
 		</div>
-		<input id="local-search-input" class="form-control" placeholder="搜索什么..." type="text" maxlength="200" autocomplete="off" aria-describedby="local-search-status" aria-controls="local-search-result" data-search-url="/search.2499c697b1a5.json">
+		<input id="local-search-input" class="form-control" placeholder="搜索什么..." type="text" maxlength="200" autocomplete="off" aria-describedby="local-search-status" aria-controls="local-search-result" data-search-url="/search.dfbffbf7c891.json">
 	</div>
 	<p id="local-search-status" class="sr-only mt-3 mb-2" role="status" aria-live="polite">输入关键词，查找文章标题与正文。</p>
 	<button id="local-search-retry" class="btn btn-primary btn-sm" type="button" hidden>重新加载搜索</button>
@@ -601,11 +601,23 @@
 										<ul class='site-friend-links-ul'>
 											
 												<li class='site-friend-links-item'>
-													<a href='https://cyx2009.top/' rel='noopener' target='_blank'>cyx2009 Home</a>
+													<a href='https://cyx2009.top/' rel='noopener' target='_blank'>Caylex terminal</a>
 												</li>
 											
 												<li class='site-friend-links-item'>
 													<a href='https://yin-xin.fun/' rel='noopener' target='_blank'>吟心</a>
+												</li>
+											
+												<li class='site-friend-links-item'>
+													<a href='https://cp-archive.cyx2009.top/' rel='noopener' target='_blank'>CP Archive</a>
+												</li>
+											
+												<li class='site-friend-links-item'>
+													<a href='https://album.cyx2009.top/' rel='noopener' target='_blank'>你要 v 我 50 吗</a>
+												</li>
+											
+												<li class='site-friend-links-item'>
+													<a href='https://lab.cyx2009.top/' rel='noopener' target='_blank'>CYX Lab Tools</a>
 												</li>
 											
 										</ul>
@@ -666,7 +678,7 @@
 						
 						<div class="post-meta-detail post-meta-detail-time">
 							<i class="fa fa-clock-o" aria-hidden="true"></i>
-							<time title="发布于 2026-1-13 10:59:00 | 编辑于 2026-9-23 7:12:21">2026-1-13 10:59
+							<time title="发布于 2026-1-13 10:59:00 | 编辑于 2026-12-19 17:32:29">2026-1-13 10:59
 							</time>
 						</div>
 					
@@ -693,7 +705,7 @@
 						
 						<div class="post-meta-detail post-meta-detail-words">
 							<i class="fa fa-file-word-o" aria-hidden="true"></i>
-							11.7k 字
+							11.8k 字
 						</div>
 					
 						
@@ -701,7 +713,7 @@
 						
 						<div class="post-meta-detail post-meta-detail-readingtime">
 							<i class="fa fa-hourglass-end" aria-hidden="true"></i>
-							57 分钟
+							58 分钟
 						</div>
 					
 		</div>
@@ -882,6 +894,10 @@ x,a&amp;\geq 0
 <p>而部分内点法的实现仍然需要一个初始解，类似于单纯形法即可。现代 primal-dual interior-point method 并不都要求先给一个 primal feasible solution。</p>
 <hr />
 <p>上述算法都和整数大小还有精度等相关。至于 LP 能不能在强多项式时间内解决，目前还是个 Open Problem。</p>
+<p>upd：AI 降下神谕了。<a target="_blank" rel="noopener" href="https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026">math/preprints/Strongly-polynomial-linear-programming-November-24-2026 at main · openai/math</a>。</p>
+<blockquote>
+<p>A deterministic algorithm solves an explicitly given linear program with arbitrary real coefficients in strongly polynomial time, answering Smale’s ninth problem. The number of steps is polynomial in the numbers of variables and constraints. For rational input, every intermediate number has bit length polynomial in the full input length. The algorithm returns a strictly complementary optimal pair, a feasible point and an improving ray, or a sparse certificate of infeasibility. The paper also gives algorithms for convex quadratic programming and turn-based mean-payoff games.</p>
+</blockquote>
 <h2 id="linear-programming-duality">Linear Programming Duality<a class="markdownIt-Anchor" href="#linear-programming-duality"></a></h2>
 <p>回到原来的例子：</p>
 <p class='katex-block'><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.24999999999999992em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mi>min</mi><mo>⁡</mo><mspace width="1em"/><mn>7</mn><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><mn>4</mn><msub><mi>x</mi><mn>2</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mspace width="1em"/><mtext>s.t.</mtext></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≥</mo><mn>5</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>x</mi><mn>2</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≥</mo><mn>6</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mn>4</mn><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≥</mo><mn>8</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>x</mi><mn>2</mn></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>≥</mo><mn>0</mn></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
