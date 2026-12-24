@@ -13,8 +13,27 @@
     <atom:link href="https://blog.cyx2009.top/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>&#x6c89;&#x77f3;&#x9c7c;&#x60ca;&#x65cb;&#x7684;&#x4e2a;&#x4eba;&#x535a;&#x5ba2;&#xff0c;&#x8bb0;&#x5f55;&#x7b97;&#x6cd5;&#x7ade;&#x8d5b;&#x9898;&#x89e3;&#x3001;&#x5b66;&#x4e60;&#x7b14;&#x8bb0;&#x4e0e;&#x6bd4;&#x8d5b;&#x6e38;&#x8bb0;&#x3002;</description>
-    <pubDate>Mon, 21 Dec 2026 13:13:18 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 09:16:01 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>[&#x7b14;&#x8bb0;] &#x5999;&#x5999; Code Golf</title>
+      <link>https://blog.cyx2009.top/archives/cp_coding_tricks/</link>
+      <guid>https://blog.cyx2009.top/archives/cp_coding_tricks/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:01:00 GMT</pubDate>
+      
+      <description>&#x4e00;&#x4f5c;&#xff1a;ChatGPT&#x3002; &#x901a;&#x8baf;&#x4f5c;&#x8005;&#xff1a;&#x6211;&#x3002; &#x5176;&#x5b9e;&#x662f;&#x8dd1;&#x4e86; benchmark &#x7684;&#xff0c;&#x4f46;&#x662f;&#x8f93;&#x51fa;&#x592a;&#x957f;&#x4e86;&#x5c31;&#x4e0d;&#x7aef;&#x4e0a;&#x6765;&#x4e86;&#x3002; &#x4e24;&#x4e2a;&#x6574;&#x6570;&#x6a21;&#x62df;&#x4e09;&#x8fdb;&#x5236;&#x72b6;&#x6001;&#x673a; &#x6240;&#x6709;&#x5143;&#x7d20;&#x51fa;&#x73b0;&#x4e09;&#x6b21;&#xff0c;&#x53ea;&#x6709;&#x4e00;&#x4e2a;&#x5143;&#x7d20;&#x51fa;&#x73b0;&#x4e00;&#x6b21;&#xff0c;&#x8981;&#x6c42; O(n) &#x65f6;&#x95f4; O(1) &#x7a7a;&#x95f4;&#x627e;&#x51fa;&#x5b83;&#x3002; &#x672c;&#x8d28;&#x662f; (0,0)&#x2192;(1,0)&#x2192;(0,1)&#x2192;(0,0) &#x7684;&#x53d8;&#x6362;&#x3002; &#x4e0b;&#x4e00;&#x4e2a;&#x4e8c;&#x8fdb;&#x5236;&#x6392;&#x5217; &#x5bf9;&#x4e8e;&#x4e8c;&#x8fdb;&#x5236;&#x6070;&#x597d;&#x6709; &#x2026;</description>
+      
+      
+      
+      
+      <category domain="https://blog.cyx2009.top/categories/StudyNote/">StudyNote</category>
+      
+      
+      
+      <comments>https://blog.cyx2009.top/archives/cp_coding_tricks/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>[&#x9898;&#x89e3;] &#x6742;&#x9898;&#x9009;&#x8bb2; 20</title>
@@ -374,25 +393,6 @@
       
       
       <comments>https://blog.cyx2009.top/archives/PKUCPC2026/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>[&#x9898;&#x89e3;] AtCoder Regular Contest-- 219 &#x9898;&#x89e3;</title>
-      <link>https://blog.cyx2009.top/archives/ARC219/</link>
-      <guid>https://blog.cyx2009.top/archives/ARC219/</guid>
-      <pubDate>Mon, 11 May 2026 05:27:00 GMT</pubDate>
-      
-      <description>&#x5927;&#x5bb6;&#x90fd;&#x5728;&#x6253; APIO&#xff0c;&#x6211;&#x4f9d;&#x65e7;&#x7f8e;&#x7f8e;&#x5077;&#x5206;&#x3002; ARC219A Similarity https://atcoder.jp/contests/arc219/tasks/arc219_a &#x9650;&#x5236;&#x7b49;&#x4ef7;&#x4e8e;&#x7ed9;&#x51fa;&#x4e86; n &#x4e2a;&#x88ab; ban &#x6389;&#x7684;&#x7b54;&#x6848;&#xff0c;&#x5c31;&#x662f;&#x90a3; n &#x4e2a;&#x8f93;&#x5165;&#x5b57;&#x7b26;&#x4e32;&#x7684;&#x9010;&#x4f4d;&#x53d6;&#x53cd;&#x540e;&#x5f97;&#x5230;&#x7684; n &#x4e2a;&#x5b57;&#x7b26;&#x4e32;&#x3002; &#x6211;&#x4eec;&#x53ea;&#x8981;&#x627e;&#x5230;&#x4e00;&#x4e2a;&#x957f;&#x5ea6;&#x4e3a; m &#x7684;&#x5b57;&#x7b26;&#x4e32;&#x2026;</description>
-      
-      
-      
-      
-      <category domain="https://blog.cyx2009.top/categories/Solution/">Solution</category>
-      
-      
-      
-      <comments>https://blog.cyx2009.top/archives/ARC219/#disqus_thread</comments>
       
     </item>
     
