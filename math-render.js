@@ -2,7 +2,7 @@
   'use strict';
   var config = document.currentScript.dataset;
   var renderer = config.renderer;
-  var katexBase = (config.katexBase || 'https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/').replace(/\/?$/, '/');
+  var katexBase = (config.katexBase || 'https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/').replace(/\/?$/, '/');
   var dependencies = new Map();
   var work = Promise.resolve();
   var ignoredSelector = 'script, style, pre, code, textarea, noscript, option, math, svg, mjx-container, .katex, .katex-display, .katex-error, .MathJax, .tex2jax_ignore, .mermaid';

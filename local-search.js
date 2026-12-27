@@ -67,6 +67,7 @@
     });
     matches.sort(function (a, b) { return b.score - a.score; });
     if (!matches.length) {
+      status.classList.remove('sr-only');
       status.textContent = '没有找到相关文章。试试题号、较短的关键词，或使用空格组合多个关键词。';
       return;
     }

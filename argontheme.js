@@ -557,29 +557,29 @@ $(document).on("submit" , ".post-password-form" , function(){
 	return false;
 });
 /* URL 中 # 根据 ID 定位 */
-function gotoHash(hash , durtion){
-	if (hash.length == 0){
+function gotoHash(hash, duration){
+	if (!hash || hash === '#') return;
+	let id;
+	try {
+		id = decodeURIComponent(hash.slice(1));
+	} catch (_) {
 		return;
 	}
-	if ($(hash).length == 0){
-		return;
-	}
-	if (durtion == null){
-		durtion = 200;
-	}
-	$("body,html").animate({
-		scrollTop: $(hash).offset().top - 80
-	}, durtion);
+	const target = document.getElementById(id);
+	if (!target) return;
+	const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+	$("body,html").stop(true).animate({
+		scrollTop: $(target).offset().top - 80
+	}, reduce ? 0 : (duration == null ? 200 : duration));
 }
 function getHash(url){
 	return url.substring(url.indexOf('#'));
 }
 !function(){
 	$(window).on("hashchange" , function(){
-		hash = window.location.hash;
-		gotoHash(hash);
+		gotoHash(window.location.hash);
 	});
-	$(window).trigger("hashchange");
+	// Initial fragment navigation uses the browser and scroll-padding-top.
 }();
 
 /* 显示文章过时信息 Toast */
@@ -1157,13 +1157,13 @@ function highlightJsRender(){
 		return;
 	}
 	$("article pre.code").each(function(index, block) {
-		if ($(block).hasClass("no-hljs")){
+		if (!block.textContent.trim() || $(block).hasClass("no-hljs")){
 			return;
 		}
 		$(block).html("<code>" + $(block).html() + "</code>");
 	});
 	$("article pre > code").each(function(index, block) {
-		if ($(block).hasClass("no-hljs")){
+		if (!block.textContent.trim() || $(block).hasClass("no-hljs")){
 			return;
 		}
 		$(block).parent().attr("id", randomString());
