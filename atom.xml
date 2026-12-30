@@ -6,7 +6,7 @@
   <link href="https://blog.cyx2009.top/atom.xml" rel="self"/>
   
   <link href="https://blog.cyx2009.top/"/>
-  <updated>2026-12-24T09:16:01.081Z</updated>
+  <updated>2026-12-30T07:50:38.142Z</updated>
   <id>https://blog.cyx2009.top/</id>
   
   <author>
@@ -15,6 +15,23 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>[&#x95f2;&#x8bdd;] 2026-12-30 &#x65e5;&#x8bb0;</title>
+    <link href="https://blog.cyx2009.top/archives/20261230/"/>
+    <id>https://blog.cyx2009.top/archives/20261230/</id>
+    <published>2026-12-30T07:47:00.000Z</published>
+    <updated>2026-12-30T07:50:38.142Z</updated>
+    
+    
+    <summary type="html">&#x5176;&#x5b9e;&#x662f;&#x6570;&#x5b66;&#x4f5c;&#x4e1a;&#xff0c;&#x4f46;&#x662f;&#x592a;&#x6ca1;&#x6c34;&#x5e73;&#x4e86;&#x5c31;&#x5f53;&#x6210;&#x95f2;&#x8bdd;&#x65e5;&#x8bb0;&#x4e86;&#x3002; &#x9898;&#x610f;&#xff1a;&#x5229;&#x7528;&#x6570;&#x5b66;&#x5f52;&#x7eb3;&#x6cd5;&#xff0c;&#x5199;&#x51fa; &#x2211;i=1ni(i+1)2 &#x7684;&#x901a;&#x9879;&#x3002; &#x5176;&#x5b9e;&#x53ef;&#x4ee5;&#x7528;&#x5f52;&#x7eb3;&#x6cd5;&#x8bc1;&#x660e;&#x4e00;&#x4e2a;&#x66f4;&#x5f3a;&#x7684;&#x7ed3;&#x8bba;&#x3002; &#x4e00;&#x822c;&#x5730;&#xff0c;&#x82e5; F(x) &#x662f;&#x4e00;&#x4e2a; k &#x6b21;&#x591a;&#x9879;&#x5f0f;&#xff0c;&#x5219; S(n)=&#x2211;i=1nF(i) &#x662f;&#x4e00;&#x4e2a;&#x5173;&#x4e8e; n &#x7684;&#x6b21;&#x6570;&#x4e3a; k+1 &#x6b21;&#x7684;&#x591a;&#x9879;&#x5f0f;&#x3002; &#x6c42;&#x51fa;&#x8fd9;&#x4e2a; k+1 &#x6b21;&#x591a;&#x9879;&#x5f0f;&#xff0c;&#x53ef;&#x4ee5;&#x7b97;&#x51fa;&#x524d; k&#x2026;</summary>
+    
+    
+    
+    <category term="Essay" scheme="https://blog.cyx2009.top/categories/Essay/"/>
+    
+    
+  </entry>
   
   <entry>
     <title>[&#x7b14;&#x8bb0;] &#x5999;&#x5999; Code Golf</title>
@@ -38,7 +55,7 @@
     <link href="https://blog.cyx2009.top/archives/potpourri_20/"/>
     <id>https://blog.cyx2009.top/archives/potpourri_20/</id>
     <published>2026-12-16T02:49:00.000Z</published>
-    <updated>2026-12-25T10:41:40.567Z</updated>
+    <updated>2026-12-28T10:21:13.151Z</updated>
     
     
     <summary type="html">CF2297F Left Right, Right Left... &#x523b;&#x753b;&#x4e00;&#x4e0b;&#x8fd9;&#x4e2a;&#x64cd;&#x4f5c;&#x7ed3;&#x679c;&#x7684;&#x7b49;&#x4ef7;&#x5224;&#x636e;&#x5f62;&#x5f0f;&#xff0c;&#x56e0;&#x4e3a;&#x653e;&#x5230;&#x540e;&#x9762;&#x548c;&#x653e;&#x5230;&#x524d;&#x9762;&#x7684;&#x65f6;&#x5019;&#x987a;&#x5e8f;&#x662f;&#x53ef;&#x4ee5;&#x81ea;&#x5df1;&#x8c03;&#x6574;&#x7684;&#xff0c;&#x6240;&#x4ee5;&#x76f8;&#x5f53;&#x4e8e;&#x662f;&#x95ee;&#x80fd;&#x4e0d;&#x80fd;&#x9009;&#x4e00;&#x4e2a;&#x9012;&#x589e;&#x7684;&#x5b50;&#x5e8f;&#x5217;&#x51fa;&#x6765;&#xff0c;&#x7136;&#x540e;&#x503c;&#x57df;&#x66f4;&#x5c0f;&#x7684;&#x53ea;&#x6709;&#x5947;&#x6570;&#xff0c;&#x503c;&#x57df;&#x66f4;&#x5927;&#x7684;&#x53ea;&#x6709;&#x5076;&#x6570;&#x3002; &#x8fd9;&#x4e2a;&#x8fd8;&#x662f;&#x6709;&#x70b9;&#x96be;&#x53d7;&#xff0c;&#x518d;&#x53d8;&#x4e00;&#x4e0b;&#x8f6c;&#x5316;&#xff0c;&#x53d8;&#x6210;&#x80fd;&#x4e0d;&#x80fd;&#x9009;&#x4e00;&#x6bb5;&#x5947;&#x6570;&#x503c;&#x57df;&#x4e0a;&#x7684;&#x524d;&#x7f00;&#x548c;&#x4e00;&#x6bb5;&#x5076;&#x6570;&#x503c;&#x2026;</summary>
@@ -335,23 +352,6 @@
     
     
     <category term="Essay" scheme="https://blog.cyx2009.top/categories/Essay/"/>
-    
-    
-  </entry>
-  
-  <entry>
-    <title>[&#x9898;&#x89e3;] PKUCPC2026 &#x9898;&#x89e3;</title>
-    <link href="https://blog.cyx2009.top/archives/PKUCPC2026/"/>
-    <id>https://blog.cyx2009.top/archives/PKUCPC2026/</id>
-    <published>2026-05-18T04:49:00.000Z</published>
-    <updated>2026-05-22T07:29:16.781Z</updated>
-    
-    
-    <summary type="html">&#x9898;&#x76ee;&#x5728; http://poj.openjudge.cn/campus2026/ &#x4e0a;&#x3002;&#x597d;&#x50cf;&#x975e;&#x5c0f;&#x7ec4;&#x6210;&#x5458;&#x80fd;&#x770b;&#x4f46;&#x662f;&#x4e0d;&#x80fd;&#x63d0;&#x4ea4;&#x3002; A rt(x)={x mod 9=09x mod 9&#x2260;0x mod 9 &#x4e00;&#x4e2a;&#x4e0d;&#x80fd;&#x8fc7;&#x7684;&#x60f3;&#x6cd5;&#x662f;&#x7ef4;&#x62a4;&#x533a;&#x95f4;&#x957f;&#x5ea6;&#x6a21; &#x3d5;(9) &#x7684;&#x7ed3;&#x679c;&#xff0c;&#x53ef;&#x80fd;&#x8fd8;&#x5f97;&#x5355;&#x72ec;&#x7ef4;&#x62a4; len=1 &#x7684;&#x3002;&#x5408;&#x5e76;&#x590d;&#x6742;&#x5ea6;&#x53ef;&#x80fd; 63&#xd7;63 &#x4e86;&#x7206;&#x5e72;&#x51c0;&#x4e86;&#x3002; &#x7ef4;&#x2026;</summary>
-    
-    
-    
-    <category term="Solution" scheme="https://blog.cyx2009.top/categories/Solution/"/>
     
     
   </entry>
